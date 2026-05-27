@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon.in: MODO Modular Pediatric Assistive Support System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Open Sans', sans-serif; margin: 0; padding: 0; background-color: #fff; color: #0F1111; }
+        .amazon-nav { background-color: #131921; padding: 10px 20px; display: flex; align-items: center; color: white; font-size: 14px; }
+        .amazon-nav .logo { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 20px; color: #FF9900; margin-right: 30px; }
+        .amazon-nav .search-container { flex-grow: 1; display: flex; margin: 0 20px; }
+        .amazon-nav .search-bar { width: 100%; padding: 10px; border: none; border-radius: 4px 0 0 4px; font-size: 15px; }
+        .amazon-nav .search-btn { background-color: #FEBD69; border: none; padding: 0 15px; border-radius: 0 4px 4px 0; cursor: pointer; color: #111; }
+        .main-container { max-width: 1500px; margin: 0 auto; padding: 20px; display: grid; grid-template-columns: 42% 38% 20%; gap: 25px; }
+        .image-col { display: flex; flex-direction: column; gap: 15px; position: sticky; top: 20px; }
+        .main-image-box { border: 1px solid #E7E7E7; border-radius: 8px; width: 100%; height: 480px; display: flex; align-items: center; justify-content: center; background: #fff; padding: 10px; }
+        .main-image-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        .thumbnail-row { display: flex; gap: 10px; justify-content: center; overflow-x: auto; padding-bottom: 5px; }
+        .thumb-box { border: 1px solid #A2A6AC; border-radius: 4px; width: 62px; height: 62px; cursor: pointer; display: flex; align-items: center; justify-content: center; background: #fff; padding: 2px; }
+        .thumb-box:hover, .thumb-box.active { border-color: #E47911; box-shadow: 0 0 3px #E47911; }
+        .thumb-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        .center-col { padding: 0 10px; }
+        .brand-link { color: #007185; text-decoration: none; font-size: 14px; font-weight: 500; }
+        .brand-link:hover { color: #C7511F; text-decoration: underline; }
+        .product-title { font-family: 'Montserrat', sans-serif; font-size: 23px; font-weight: 500; line-height: 1.3; margin-top: 5px; margin-bottom: 10px; color: #0F1111; }
+        .rating-row { display: flex; align-items: center; gap: 10px; border-bottom: 1px solid #E7E7E7; padding-bottom: 15px; margin-bottom: 15px; }
+        .stars { color: #DE7921; }
+        .rating-count { color: #007185; font-size: 14px; text-decoration: none; }
+        .rating-count:hover { color: #C7511F; text-decoration: underline; }
+        .price-row { margin-bottom: 15px; }
+        .discount-percentage { color: #CC0C39; font-size: 28px; font-weight: 300; }
+        .actual-price { font-size: 28px; font-weight: 700; color: #0F1111; }
+        .mrp-row { color: #565959; font-size: 14px; margin-top: 5px; }
+        .strike-through { text-decoration: line-through; }
+        .taxes-inclusive { font-size: 12px; color: #565959; display: block; margin-top: 2px;}
+        .badge-container { display: flex; gap: 20px; border-top: 1px solid #E7E7E7; border-bottom: 1px solid #E7E7E7; padding: 15px 0; margin: 20px 0; }
+        .badge-item { text-align: center; flex: 1; }
+        .badge-item i { color: #2D7D9A; font-size: 24px; margin-bottom: 8px; }
+        .badge-item span { display: block; font-size: 12px; color: #007185; font-weight: 600; }
+        .about-heading { font-size: 16px; font-weight: 700; margin-bottom: 10px; }
+        .about-list { padding-left: 20px; margin: 0; }
+        .about-list li { font-size: 14px; line-height: 1.5; margin-bottom: 12px; color: #0F1111; }
+        .right-col { border: 1px solid #D5D9D9; border-radius: 8px; padding: 20px; height: fit-content; background: #FFF; }
+        .delivery-text { font-size: 14px; margin-bottom: 15px; }
+        .stock-status { color: #B12704; font-weight: 700; font-size: 18px; margin-bottom: 15px; }
+        .btn-amazon { display: block; width: 100%; padding: 10px 0; border-radius: 20px; border: 1px solid; text-align: center; font-size: 14px; font-weight: 500; cursor: pointer; margin-bottom: 10px; text-decoration: none; }
+        .btn-cart { background-color: #FFD814; border-color: #FCD200; color: #0F1111; }
+        .btn-cart:hover { background-color: #F7CA00; }
+        .btn-buy { background-color: #FFA41C; border-color: #FF8F00; color: #FFF; }
+        .btn-buy:hover { background-color: #FA8F00; }
+        .secure-transaction { font-size: 12px; color: #007185; display: flex; align-items: center; gap: 5px; margin-top: 15px; }
+    </style>
+</head>
+<body>
+
+    <div class="amazon-nav">
+        <div class="logo">amazon.in</div>
+        <div style="font-size: 12px; line-height: 1.2; margin-right: 15px;">
+            <span style="color: #ccc; display: block;">Delivering to Mumbai 400076</span>
+            <strong style="font-size: 14px;"><i class="fa-solid fa-location-dot"></i> Powai, IIT-B</strong>
+        </div>
+        <div class="search-container">
+            <input type="text" class="search-bar" value="MODO clinical pediatric transformable activity chair and gait walker">
+            <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div style="margin-left: 20px; font-weight: 600; cursor: pointer;">Hello, Sign in</div>
+    </div>
+
+    <div class="main-container">
+        
+        <div class="image-col">
+            <div class="main-image-box">
+                <img id="mainViewport" src="modo-1.png" alt="MODO Primary Configuration">
+            </div>
+            <div class="thumbnail-row">
+                <div class="thumb-box active" onclick="swapView('modo-1.png', this)">
+                    <img src="modo-1.png" alt="Hero view thumb">
+                </div>
+                <div class="thumb-box" onclick="swapView('modo-2.png', this)">
+                    <img src="modo-2.png" alt="Sitting thumb">
+                </div>
+                <div class="thumb-box" onclick="swapView('modo-3.png', this)">
+                    <img src="modo-3.png" alt="Standing thumb">
+                </div>
+                <div class="thumb-box" onclick="swapView('modo-4.png', this)">
+                    <img src="modo-4.png" alt="Walking thumb">
+                </div>
+                <div class="thumb-box" onclick="swapView('modo-5.png', this)">
+                    <img src="modo-5.png" alt="Exploded thumb">
+                </div>
+                <div class="thumb-box" onclick="swapView('modo-6.png', this)">
+                    <img src="modo-6.png" alt="Blueprint thumb">
+                </div>
+            </div>
+        </div>
+
+        <div class="center-col">
+            <a href="#" class="brand-link">Visit the MODO Core Mobility Store</a>
+            <h1 class="product-title">MODO Pediatric Growth-Adaptive Assistive System – Multi-Functional 4-in-1 Postural Management Chair, Reclining Feeding Station, and Upright Hands-Free Gait Trainer for Cerebral Palsy Ages 2-6 (Satin Teal/Terracotta)</h1>
+            
+            <div class="rating-row">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <span style="font-size: 14px; margin-left: 5px;">4.8 out of 5</span>
+                </div>
+                <a href="#" class="rating-count">42 customer reviews</a>
+            </div>
+
+            <div class="price-row">
+                <span class="discount-percentage">-28%</span>
+                <span class="actual-price"><span style="font-size: 16px; vertical-align: top; position: relative; top: -6px;">₹</span>12,599</span>
+                <div class="mrp-row">M.R.P.: <span class="strike-through">₹17,599</span> <span class="taxes-inclusive">All taxes included in price profile</span></div>
+            </div>
+
+            <div class="badge-container">
+                <div class="badge-item">
+                    <i class="fa-solid fa-truck-medical"></i>
+                    <span>Free Medical Ship</span>
+                </div>
+                <div class="badge-item">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>IDC Evaluated</span>
+                </div>
+                <div class="badge-item">
+                    <i class="fa-solid fa-arrows-spin"></i>
+                    <span>Lifecycle Leased</span>
+                </div>
+            </div>
+
+            <div class="about-heading">Product Pillars & Technical Merits</div>
+            <ul class="about-list">
+                <li><strong>4-IN-1 STAGE CONFIGURATION:</strong> Adapts smoothly from a highly structured postural support chair to an active mealtime tray stand, a vertical stander, and a dynamic open-back walking frame. Replaces three standalone clinical aids, solving layout clutter.</li>
+                <li><strong>RIGID PELVIC FREEDOM UNLOCK:</strong> Specifically engineered for therapeutic positioning metrics (GMFCS Levels III-IV). Locks pelvic coordinates deeply to establish immediate thoracic trunk protection, unlocking distal head and fine arm motor skills.</li>
+                <li><strong>ANTI-TOPPLING TRAPEZOIDAL PROFILE:</strong> Developed from 1:1 scale mockup structural testing data. Features an expanded non-parallel rear wheel alignment footprint that anchors dynamic child mass securely during abrupt extensor push spasms.</li>
+                <li><strong>30-SECOND CAREGIVER RECONFIGURATION:</strong> Features knurled matte high-friction TPU overmolds and fast stainless steel quick-release pins. Allows a single caregiver to execute full height alignment changes and mode transitions seamlessly under 30 seconds.</li>
+                <li><strong>MICRO-CLIMATE RESPONSIVE FABRICS:</strong> Core contact cushioning utilizes compression-molded closed-cell Neoprene foam lined with a breathable 3D Polyester Spacer Mesh face. Controls spastic sweating, stays fully water-resistant, and is easily wiped clean.</li>
+            </ul>
+        </div>
+
+        <div class="right-col">
+            <div style="font-size: 24px; font-weight: 400; margin-bottom: 10px;">₹12,599.00</div>
+            <div class="delivery-text">
+                <strong>FREE delivery</strong> by tomorrow morning. Order within <span style="color: #007600; font-weight: 600;">2 hrs 44 mins</span>.
+            </div>
+            <div class="stock-status">Only 2 left in stock - order soon.</div>
+            
+            <a href="#" class="btn-amazon btn-cart">Add to Cart</a>
+            <a href="#" class="btn-amazon btn-buy">Buy Now</a>
+
+            <div class="secure-transaction">
+                <i class="fa-solid fa-shield-halved"></i> Verified Clinical Asset
+            </div>
+            <div style="font-size: 12px; margin-top: 15px; color: #565959;">
+                Dispatched from and sold directly by MODO Assistive Tech Labs India.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function swapView(srcPath, element) {
+            document.getElementById('mainViewport').src = srcPath;
+            const boxes = document.getElementsByClassName('thumb-box');
+            for(let i=0; i<boxes.length; i++) {
+                boxes[i].classList.remove('active');
+            }
+            element.classList.add('active');
+        }
+    </script>
+</body>
+</html>
